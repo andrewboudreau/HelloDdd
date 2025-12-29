@@ -1,9 +1,3 @@
----
-layout: default
-title: Domain Model
-nav_order: 5
----
-
 # Domain Model
 
 The domain layer contains all business logic and rules.

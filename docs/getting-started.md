@@ -1,9 +1,3 @@
----
-layout: default
-title: Getting Started
-nav_order: 2
----
-
 # Getting Started
 
 This guide will help you set up and run TenantOrgManagement locally.
@@ -17,7 +11,7 @@ This guide will help you set up and run TenantOrgManagement locally.
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/HelloDdd.git
+git clone https://github.com/andrewboudreau/HelloDdd.git
 cd HelloDdd
 ```
 
@@ -103,6 +97,6 @@ curl -X POST http://localhost:5000/tenants \
 
 ## Next Steps
 
-- [Architecture]({% link architecture.md %}) - Understand the system design
-- [API Reference]({% link api.md %}) - Explore all endpoints
-- [Domain Model]({% link domain.md %}) - Learn the business rules
+- [Architecture](architecture.md) - Understand the system design
+- [API Reference](api.md) - Explore all endpoints
+- [Domain Model](domain.md) - Learn the business rules

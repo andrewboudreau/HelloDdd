@@ -1,9 +1,3 @@
----
-layout: default
-title: API Reference
-nav_order: 4
----
-
 # API Reference
 
 All endpoints use JSON for request and response bodies.
@@ -109,8 +103,7 @@ POST /tenants/{tenantId}/locations
 }
 ```
 
-{: .warning }
-> Location count is limited by subscription tier (MaxSchedules entitlement).
+> **Note:** Location count is limited by subscription tier (MaxSchedules entitlement).
 
 ---
 
@@ -174,8 +167,7 @@ POST /tenants/{tenantId}/memberships/{userId}/disable
 
 **Response:** `200 OK`
 
-{: .warning }
-> Cannot disable the last TenantOwner.
+> **Warning:** Cannot disable the last TenantOwner.
 
 ---
 
@@ -189,8 +181,7 @@ DELETE /tenants/{tenantId}/memberships/{userId}
 
 **Response:** `200 OK`
 
-{: .warning }
-> Cannot remove the last TenantOwner.
+> **Warning:** Cannot remove the last TenantOwner.
 
 ---
 
@@ -221,8 +212,7 @@ POST /tenants/{tenantId}/invitations
 }
 ```
 
-{: .note }
-> Invitations expire after 7 days by default.
+> **Note:** Invitations expire after 7 days by default.
 
 ---
 

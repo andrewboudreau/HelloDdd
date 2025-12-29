@@ -1,18 +1,8 @@
----
-layout: default
-title: Home
-nav_order: 1
-description: "TenantOrgManagement - A multi-tenant organization management system built with Domain-Driven Design"
-permalink: /
----
-
 # TenantOrgManagement
 
 A multi-tenant SaaS platform for organization management built with **Domain-Driven Design** principles.
-{: .fs-6 .fw-300 }
 
-[Get Started]({% link getting-started.md %}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[View on GitHub](https://github.com/yourusername/HelloDdd){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Get Started](getting-started.md) | [View on GitHub](https://github.com/andrewboudreau/HelloDdd)
 
 ---
 
@@ -57,12 +47,12 @@ TenantOrgManagement is a .NET 10.0 application that demonstrates clean architect
 └─────────────────────────────────────────────────────────────┘
 ```
 
-## Quick Links
+## Documentation
 
-- [Getting Started]({% link getting-started.md %}) - Setup and run the project
-- [Architecture]({% link architecture.md %}) - System design and patterns
-- [API Reference]({% link api.md %}) - REST API endpoints
-- [Domain Model]({% link domain.md %}) - Entities and business rules
+- [Getting Started](getting-started.md) - Setup and run the project
+- [Architecture](architecture.md) - System design and patterns
+- [API Reference](api.md) - REST API endpoints
+- [Domain Model](domain.md) - Entities and business rules
 
 ## Subscription Tiers
 

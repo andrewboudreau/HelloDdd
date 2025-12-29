@@ -1,9 +1,3 @@
----
-layout: default
-title: Architecture
-nav_order: 3
----
-
 # Architecture
 
 TenantOrgManagement follows **Domain-Driven Design** with **Clean Architecture** principles.
@@ -11,7 +5,6 @@ TenantOrgManagement follows **Domain-Driven Design** with **Clean Architecture**
 ## Layers
 
 ### Domain Layer
-{: .text-purple-000 }
 
 The innermost layer containing pure business logic with **zero external dependencies**.
 
@@ -22,7 +15,6 @@ The innermost layer containing pure business logic with **zero external dependen
 - **Exceptions**: DomainException for business rule violations
 
 ### Application Layer
-{: .text-blue-000 }
 
 Orchestrates domain operations through command handlers.
 
@@ -31,7 +23,6 @@ Orchestrates domain operations through command handlers.
 - **Handlers**: One handler per use case (CreateSubscription, InviteUser, etc.)
 
 ### Infrastructure Layer
-{: .text-green-000 }
 
 Implements external concerns like data persistence.
 
@@ -40,7 +31,6 @@ Implements external concerns like data persistence.
 - **Services**: SystemClock
 
 ### API Layer
-{: .text-yellow-000 }
 
 HTTP entry point using ASP.NET Core Minimal APIs.
 

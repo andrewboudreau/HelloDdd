@@ -5,7 +5,9 @@
       "Bash(tree:*)",
       "Bash(powershell -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\andre\\\\source\\\\repos\\\\HelloDdd'' -Recurse -Directory | Select-Object FullName\")",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Multi-tenant DDD application with documentation\n\n- Domain layer with Tenant aggregate \\(memberships, invitations, subscriptions\\)\n- Application layer with 9 command handlers\n- Infrastructure layer with EF Core PostgreSQL persistence\n- API layer with ASP.NET Core minimal APIs\n- Unit tests with xUnit\n- GitHub Pages documentation site \\(Jekyll/just-the-docs\\)\n- Project documentation \\(CLAUDE.md, ARCHITECTURE.md, etc.\\)\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(gh auth status:*)"
     ]
   },
   "enableAllProjectMcpServers": true,
